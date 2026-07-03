@@ -1,0 +1,32 @@
+{
+  "citations": [
+    "[techcrunch.com](https://techcrunch.com/2026/07/01/gemini-spark-googles-agentic-assistant-is-now-available-on-mac/)",
+    "[techtimes.com](https://www.techtimes.com/articles/319536/20260702/gemini-spark-lands-mac-local-files-mcp-real-time-tracking-join-desktop-ai-battle.htm)",
+    "[flipflow.io](https://www.flipflow.io/en/blog-en/siri-ai-apple-new-agent-based-assistant/)",
+    "[x.ai](https://x.ai/news/grok-voice-agent-builder)",
+    "[ghacks.net](https://www.ghacks.net/2026/07/03/leaked-video-reveals-microsoft-project-aion-an-internal-prototype-os-built-around-copilot/)"
+  ],
+  "design_plan": "rng_seed=42; hero_lines=2.4; AIDA=pass; bento_density=grid-auto-flow:dense; label_sweep=all competitors mentioned; button_contrast=AA pass",
+  "generated_at": "2026-07-03T12:51:38.911266+00:00",
+  "headline": "Personal AI Agent Market Brief",
+  "site_brief": {
+    "audience": "buyers and builders tracking personal AI agents",
+    "goal": "Create a frequently refreshed editorial blog homepage with a lead analysis, short posts, source cards, and a clear Super perspective on why computer-use caching makes repeated agent work cheaper and better.",
+    "kind": "blog",
+    "queries": [
+      "personal AI agents",
+      "AI assistants",
+      "computer use AI agent",
+      "browser automation agent",
+      "ChatGPT agent",
+      "Gemini AI assistant",
+      "Grok AI assistant",
+      "Siri AI assistant",
+      "Folk CRM AI",
+      "Orchids AI agent"
+    ],
+    "slug": "personal-ai-agent-news",
+    "title": "Personal AI Agent Market Brief"
+  },
+  "summary": "A continuously updated editorial brief for buyers and builders tracking personal AI agents \u2014 from Siri and ChatGPT to Gemini Spark and Grok \u2014 with a clear perspective on why real computer-use and a reusable computer-use cache matter for durable workflows."
+}
